@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        135deg, #ffffff, #ffe680, #b388eb, #ffffff
+    );
+    background-size: 300% 300%;
+    animation: gradientMove 10s ease infinite;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    overflow: hidden;
+}
+
+.letter {
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.95);
+    width: 80%;
+    max-width: 400px;
+    padding: 35px 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 30px #9b72cf;
+    animation: appear 1.2s ease-out;
+}
+
+.envelope {
+    font-size: 75px;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+h1 {
+    color: #7b2cbf;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+button {
+    background: #7b2cbf;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+}
+
+button:hover {
+    background: #ffd54f;
+    color: #4a148c;
+    transform: scale(1.08);
+}
+
+h5 {
+    color: #9370b5;
+    font-weight: normal;
+}
+
+.floating-hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+}
+
+.floating-hearts span {
+    position: absolute;
+    bottom: -60px;
+    font-size: 30px;
+    animation: floatUp 7s linear infinite;
+}
+
+.floating-hearts span:nth-child(1) { left: 8%; }
+.floating-hearts span:nth-child(2) { left: 23%; animation-delay: 2s; }
+.floating-hearts span:nth-child(3) { left: 42%; animation-delay: 4s; }
+.floating-hearts span:nth-child(4) { left: 65%; animation-delay: 1s; }
+.floating-hearts span:nth-child(5) { left: 80%; animation-delay: 3s; }
+.floating-hearts span:nth-child(6) { left: 93%; animation-delay: 5s; }
+
+@keyframes gradientMove {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 0; }
+    15% { opacity: 0.8; }
+    85% { opacity: 0.8; }
+    100% { transform: translateY(-110vh); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

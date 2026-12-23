@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Love Letter</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: linear-gradient(135deg, #ffffff, #ffe680, #b388eb);
+            background-size: 200% 200%;
+            animation: gradientMove 10s ease infinite;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px 15px;
+        }
+
+        .letter {
+            background: white;
+            max-width: 450px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px #9b72cf;
+            animation: appear 1.2s ease-out;
+        }
+
+        h1 {
+            color: #7b2cbf;
+        }
+
+        p {
+            color: #555;
+            font-size: 18px;
+            line-height: 1.7;
+            text-align: left;
+        }
+
+        .heart {
+            font-size: 65px;
+            animation: pulse 1.8s ease-in-out infinite;
+        }
+
+        .signature {
+            color: #7b2cbf;
+            text-align: right;
+            font-style: italic;
+        }
+
+        button {
+            background: #7b2cbf;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        button:hover {
+            background: #ffd54f;
+            color: #4a148c;
+            transform: scale(1.05);
+        }
+
+        @keyframes appear {
+            from { opacity: 0; transform: translateY(25px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+        }
+
+        @keyframes gradientMove {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="letter">
+        <div class="heart">💜</div>
+        <h1>My Love Letter</h1>
+
+        <p>Dear Candice,</p>
+
+        <p>
+             i been wating to say this for a long time but im scared to say.
+            So instead of saying it i wrote it down and i make a effort to 
+            make this code for you.
+        </p>
+
+        <p>
+            i want to say to you that i like you,maybe you would notice it,but you make my day special
+             even through the simplest things.seeing you, talking to you, or even just being around you
+              makes me happy in ways I can't really explain.
+        </p>
+
+        <p>
+            I first noticed you on the first day of school.
+            At first, I didn't think much of it, but as the
+            days went by, I started to see how smart, beautiful,
+            and funny you are. I want to know more about you
+            and the little things that make you who you are.
+        </p>
+
+        <p>
+            I'm not writing this to pressure you or make things
+            awkward between us. I just wanted to be honest about
+            how I feel. Whatever your response may be, I'll
+            respect it.
+        </p>
+
+        <p>
+            I don't expect anything in return. I just wanted
+            to tell you something I've been keeping to myself
+            for a while.
+        </p>
+
+        <p>
+            I like you, Candice. More than you think. 💛
+        </p>
+
+        <p class="signature">
+            With love,<br>
+            jeperson
+        </p>
+
+        <button onclick="window.location.href='index.html'">
+            Back to Home
+        </button>
+    </div>
+</body>
+</html>
